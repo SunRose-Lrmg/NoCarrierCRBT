@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoCarrierCRBT</string>
+    <string name="xposed_description">覆盖运营商 CarrierConfig 与 IMS VT 状态，屏蔽拨号等待时的 5G 视频彩铃广告</string>
+</resources>

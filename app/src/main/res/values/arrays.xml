@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.android.phone</item>
+        <item>com.android.server.telecom</item>
+        <item>com.google.android.dialer</item>
+        <item>com.android.incallui</item>
+    </string-array>
+</resources>
